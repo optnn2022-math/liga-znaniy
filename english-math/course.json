@@ -1,0 +1,1331 @@
+{
+  "version": 1,
+  "title": "English for Math Teachers",
+  "lessons": [
+    {
+      "id": 1,
+      "title": "Hello! I am a teacher",
+      "ru": "Знакомство и первые фразы",
+      "goal": "Представиться, поздороваться с учеником и прочитать простую сумму.",
+      "review": [
+        "Произнесите вслух знакомые английские слова, если они есть. Не подглядывайте.",
+        "Найдите удобный темп: повторяйте каждую фразу за голосом два раза."
+      ],
+      "words": [
+        [
+          "Hello!",
+          "Здравствуйте!"
+        ],
+        [
+          "My name is…",
+          "Меня зовут…"
+        ],
+        [
+          "I am a teacher.",
+          "Я преподаватель."
+        ],
+        [
+          "I teach maths.",
+          "Я преподаю математику."
+        ],
+        [
+          "Nice to meet you.",
+          "Приятно познакомиться."
+        ],
+        [
+          "Thank you.",
+          "Спасибо."
+        ],
+        [
+          "How are you?",
+          "Как дела?"
+        ],
+        [
+          "I'm fine.",
+          "У меня всё хорошо."
+        ]
+      ],
+      "grammar": {
+        "title": "I am / My name is",
+        "rule": "Для рассказа о себе: I am + кто я / какой я. My name is + имя. С профессией в единственном числе обычно нужен a/an.",
+        "examples": [
+          [
+            "I am a teacher.",
+            "Я преподаватель."
+          ],
+          [
+            "I am a maths teacher.",
+            "Я преподаватель математики."
+          ],
+          [
+            "My name is Anna.",
+            "Меня зовут Анна."
+          ]
+        ]
+      },
+      "listening": {
+        "lines": [
+          [
+            "Hello! My name is Sam.",
+            "Привет! Меня зовут Сэм."
+          ],
+          [
+            "Nice to meet you.",
+            "Приятно познакомиться."
+          ],
+          [
+            "I am a maths teacher.",
+            "Я преподаватель математики."
+          ]
+        ],
+        "question": "Кем работает говорящий?",
+        "options": [
+          "Преподаватель математики",
+          "Программист",
+          "Врач"
+        ],
+        "answer": 0
+      },
+      "math": [
+        [
+          "one",
+          "один"
+        ],
+        [
+          "two",
+          "два"
+        ],
+        [
+          "three",
+          "три"
+        ],
+        [
+          "plus",
+          "плюс"
+        ],
+        [
+          "equals",
+          "равно"
+        ],
+        [
+          "One plus two equals three.",
+          "1 + 2 = 3."
+        ]
+      ],
+      "speaking": {
+        "task": "Представьтесь, назовите профессию, прочитайте 1 + 2 = 3. Скажите всё без подсказки, затем сравните с образцом.",
+        "model": "Hello! My name is [your name]. I am a maths teacher. Nice to meet you. One plus two equals three."
+      },
+      "quiz": [
+        {
+          "q": "Выберите перевод: Я преподаватель.",
+          "o": [
+            "I am a teacher.",
+            "I is a teacher.",
+            "I am teacher."
+          ],
+          "a": 0,
+          "why": "I am + a teacher."
+        },
+        {
+          "q": "Как сказать «Меня зовут …»?",
+          "o": [
+            "My name are…",
+            "My name is…",
+            "I name…"
+          ],
+          "a": 1,
+          "why": "My name — единственное число, поэтому is."
+        },
+        {
+          "q": "Что означает Nice to meet you?",
+          "o": [
+            "Доброе утро",
+            "Приятно познакомиться",
+            "До свидания"
+          ],
+          "a": 1,
+          "why": "Так говорят при знакомстве."
+        },
+        {
+          "q": "Что означает plus?",
+          "o": [
+            "минус",
+            "равно",
+            "плюс"
+          ],
+          "a": 2,
+          "why": "Plus — плюс."
+        },
+        {
+          "q": "Прочитайте 1 + 2 = 3.",
+          "o": [
+            "One plus two equals three.",
+            "Two plus one equals two.",
+            "One minus two equals three."
+          ],
+          "a": 0,
+          "why": "One + two = three."
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "title": "Numbers and classroom words",
+      "ru": "Числа и команды урока",
+      "goal": "Считать от 1 до 10 и давать простые инструкции ученику.",
+      "review": [
+        "Назовите себя и профессию по-английски.",
+        "Прочитайте 1 + 2 = 3, не заглядывая в урок 1."
+      ],
+      "words": [
+        [
+          "Good morning!",
+          "Доброе утро!"
+        ],
+        [
+          "Let's start.",
+          "Начнём."
+        ],
+        [
+          "Listen, please.",
+          "Послушайте, пожалуйста."
+        ],
+        [
+          "Look at the board.",
+          "Посмотрите на доску."
+        ],
+        [
+          "Read the question.",
+          "Прочитайте вопрос."
+        ],
+        [
+          "Write your answer.",
+          "Запишите ответ."
+        ],
+        [
+          "Well done!",
+          "Молодец!"
+        ],
+        [
+          "See you!",
+          "До встречи!"
+        ]
+      ],
+      "grammar": {
+        "title": "Команды: глагол в начале",
+        "rule": "Для инструкции используем начальную форму глагола без подлежащего: Look, Read, Write. Please делает просьбу вежливой.",
+        "examples": [
+          [
+            "Read, please.",
+            "Прочитайте, пожалуйста."
+          ],
+          [
+            "Write the number.",
+            "Запишите число."
+          ],
+          [
+            "Let's start the lesson.",
+            "Давайте начнём урок."
+          ]
+        ]
+      },
+      "listening": {
+        "lines": [
+          [
+            "Good morning! Let's start.",
+            "Доброе утро! Начнём."
+          ],
+          [
+            "Look at the board.",
+            "Посмотрите на доску."
+          ],
+          [
+            "Write your answer, please.",
+            "Запишите свой ответ, пожалуйста."
+          ]
+        ],
+        "question": "Что преподаватель просит сделать последним?",
+        "options": [
+          "Прочитать текст",
+          "Записать ответ",
+          "Закрыть тетрадь"
+        ],
+        "answer": 1
+      },
+      "math": [
+        [
+          "four",
+          "четыре"
+        ],
+        [
+          "five",
+          "пять"
+        ],
+        [
+          "six",
+          "шесть"
+        ],
+        [
+          "seven",
+          "семь"
+        ],
+        [
+          "eight",
+          "восемь"
+        ],
+        [
+          "nine",
+          "девять"
+        ],
+        [
+          "ten",
+          "десять"
+        ],
+        [
+          "Three plus four equals seven.",
+          "3 + 4 = 7."
+        ]
+      ],
+      "speaking": {
+        "task": "Начните воображаемый урок. Дайте две команды и прочитайте 3 + 4 = 7. Затем похвалите ученика.",
+        "model": "Good morning! Let's start. Look at the board. Write your answer, please. Three plus four equals seven. Well done!"
+      },
+      "quiz": [
+        {
+          "q": "Как попросить записать ответ?",
+          "o": [
+            "Listen, please.",
+            "Write your answer.",
+            "Read the question."
+          ],
+          "a": 1,
+          "why": "Write — писать."
+        },
+        {
+          "q": "Eight — это…",
+          "o": [
+            "6",
+            "9",
+            "8"
+          ],
+          "a": 2,
+          "why": "Eight — 8."
+        },
+        {
+          "q": "3 + 4 = 7",
+          "o": [
+            "Three plus four equals seven.",
+            "Three plus four equals six.",
+            "Four minus three equals seven."
+          ],
+          "a": 0,
+          "why": "Three, four, seven."
+        },
+        {
+          "q": "«Посмотрите на доску».",
+          "o": [
+            "Look at the board.",
+            "Read the answer.",
+            "Let's finish."
+          ],
+          "a": 0,
+          "why": "Look at — посмотреть на."
+        },
+        {
+          "q": "Как похвалить ученика?",
+          "o": [
+            "See you!",
+            "Well done!",
+            "Good morning!"
+          ],
+          "a": 1,
+          "why": "Well done! — молодец."
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "title": "Do you understand?",
+      "ru": "Вопросы и понимание",
+      "goal": "Задавать простые вопросы и читать вычитание.",
+      "review": [
+        "Произнесите числа от 1 до 10.",
+        "Дайте две команды на английском."
+      ],
+      "words": [
+        [
+          "Do you understand?",
+          "Вы понимаете?"
+        ],
+        [
+          "Yes, I do.",
+          "Да."
+        ],
+        [
+          "No, I don't.",
+          "Нет."
+        ],
+        [
+          "Can you repeat?",
+          "Можете повторить?"
+        ],
+        [
+          "What is your name?",
+          "Как вас зовут?"
+        ],
+        [
+          "What is the answer?",
+          "Какой ответ?"
+        ],
+        [
+          "I don't know.",
+          "Я не знаю."
+        ],
+        [
+          "Try again.",
+          "Попробуйте ещё раз."
+        ]
+      ],
+      "grammar": {
+        "title": "Do you…? / What is…?",
+        "rule": "Do you + глагол — вопрос о действии: Do you understand? What is + предмет — вопрос «Что / какой…?». Короткие ответы: Yes, I do / No, I don't.",
+        "examples": [
+          [
+            "Do you speak English?",
+            "Вы говорите по-английски?"
+          ],
+          [
+            "What is the answer?",
+            "Какой ответ?"
+          ],
+          [
+            "No, I don't.",
+            "Нет."
+          ]
+        ]
+      },
+      "listening": {
+        "lines": [
+          [
+            "What is the answer?",
+            "Какой ответ?"
+          ],
+          [
+            "I don't know.",
+            "Я не знаю."
+          ],
+          [
+            "Try again, please.",
+            "Попробуйте ещё раз, пожалуйста."
+          ]
+        ],
+        "question": "Что отвечает ученик?",
+        "options": [
+          "Он не знает",
+          "Он готов",
+          "Он понял"
+        ],
+        "answer": 0
+      },
+      "math": [
+        [
+          "minus",
+          "минус"
+        ],
+        [
+          "subtract",
+          "вычесть"
+        ],
+        [
+          "number",
+          "число"
+        ],
+        [
+          "answer",
+          "ответ"
+        ],
+        [
+          "Nine minus four equals five.",
+          "9 − 4 = 5."
+        ],
+        [
+          "Subtract two from six.",
+          "Вычтите 2 из 6."
+        ]
+      ],
+      "speaking": {
+        "task": "Задайте ученику вопрос, прочитайте 9 − 4 = 5 и предложите повторить. Сыграйте также роль ученика.",
+        "model": "Do you understand? What is the answer? Nine minus four equals five. Can you repeat? Well done!"
+      },
+      "quiz": [
+        {
+          "q": "«Вы понимаете?»",
+          "o": [
+            "Are you understand?",
+            "Do you understand?",
+            "You do understand?"
+          ],
+          "a": 1,
+          "why": "Вопрос с обычным глаголом: Do you + understand."
+        },
+        {
+          "q": "Что значит minus?",
+          "o": [
+            "равно",
+            "плюс",
+            "минус"
+          ],
+          "a": 2,
+          "why": "Minus — минус."
+        },
+        {
+          "q": "Вычтите 2 из 6.",
+          "o": [
+            "Subtract six from two.",
+            "Subtract two from six.",
+            "Two plus six."
+          ],
+          "a": 1,
+          "why": "Subtract A from B = B − A."
+        },
+        {
+          "q": "Что означает I don't know?",
+          "o": [
+            "Я не знаю.",
+            "Я согласна.",
+            "Я понимаю."
+          ],
+          "a": 0,
+          "why": "Don't = do not."
+        },
+        {
+          "q": "9 − 4 = 5",
+          "o": [
+            "Nine plus four equals five.",
+            "Nine minus five equals four.",
+            "Nine minus four equals five."
+          ],
+          "a": 2,
+          "why": "Nine − four = five."
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "title": "My working day",
+      "ru": "Мой рабочий день",
+      "goal": "Рассказать о работе и объяснить умножение.",
+      "review": [
+        "Скажите, что вы преподаватель математики.",
+        "Задайте вопрос ученику и прочитайте 9 − 4 = 5."
+      ],
+      "words": [
+        [
+          "I work online.",
+          "Я работаю онлайн."
+        ],
+        [
+          "I teach students.",
+          "Я обучаю учеников."
+        ],
+        [
+          "I start at nine.",
+          "Я начинаю в девять."
+        ],
+        [
+          "I prepare lessons.",
+          "Я готовлю уроки."
+        ],
+        [
+          "I explain problems.",
+          "Я объясняю задачи."
+        ],
+        [
+          "I like my job.",
+          "Мне нравится моя работа."
+        ],
+        [
+          "Every day",
+          "Каждый день"
+        ],
+        [
+          "In the evening",
+          "Вечером"
+        ]
+      ],
+      "grammar": {
+        "title": "Present Simple: I + глагол",
+        "rule": "О регулярных действиях: I + начальная форма глагола. Отрицание: I don't + глагол. Указание времени: at nine, in the evening, every day.",
+        "examples": [
+          [
+            "I work online every day.",
+            "Я работаю онлайн каждый день."
+          ],
+          [
+            "I teach maths.",
+            "Я преподаю математику."
+          ],
+          [
+            "I don't work in the morning.",
+            "Я не работаю утром."
+          ]
+        ]
+      },
+      "listening": {
+        "lines": [
+          [
+            "I teach students online.",
+            "Я обучаю учеников онлайн."
+          ],
+          [
+            "I prepare lessons in the morning.",
+            "Я готовлю уроки утром."
+          ],
+          [
+            "I like my job.",
+            "Мне нравится моя работа."
+          ]
+        ],
+        "question": "Когда преподаватель готовит уроки?",
+        "options": [
+          "Вечером",
+          "Утром",
+          "Ночью"
+        ],
+        "answer": 1
+      },
+      "math": [
+        [
+          "times",
+          "умножить на"
+        ],
+        [
+          "multiply",
+          "умножить"
+        ],
+        [
+          "product",
+          "произведение"
+        ],
+        [
+          "Two times three equals six.",
+          "2 × 3 = 6."
+        ],
+        [
+          "Multiply four by two.",
+          "Умножьте 4 на 2."
+        ],
+        [
+          "Find the product.",
+          "Найдите произведение."
+        ]
+      ],
+      "speaking": {
+        "task": "Расскажите о своём рабочем дне в четырёх предложениях. Затем объясните 2 × 3 = 6 и попросите умножить 4 на 2.",
+        "model": "I work online. I teach students. I prepare lessons every day. I like my job. Two times three equals six. Multiply four by two."
+      },
+      "quiz": [
+        {
+          "q": "Я работаю онлайн.",
+          "o": [
+            "I work online.",
+            "I am work online.",
+            "I works online."
+          ],
+          "a": 0,
+          "why": "После I используем work."
+        },
+        {
+          "q": "Вечером",
+          "o": [
+            "at evening",
+            "in the evening",
+            "on the evening"
+          ],
+          "a": 1,
+          "why": "Устойчивое выражение in the evening."
+        },
+        {
+          "q": "Find the product.",
+          "o": [
+            "Найдите сумму.",
+            "Найдите разность.",
+            "Найдите произведение."
+          ],
+          "a": 2,
+          "why": "Product — произведение."
+        },
+        {
+          "q": "Умножьте 4 на 2.",
+          "o": [
+            "Multiply four by two.",
+            "Multiply two plus four.",
+            "Divide four by two."
+          ],
+          "a": 0,
+          "why": "Multiply A by B."
+        },
+        {
+          "q": "2 × 3 = 6",
+          "o": [
+            "Two plus three equals six.",
+            "Two times three equals six.",
+            "Two times six equals three."
+          ],
+          "a": 1,
+          "why": "Times — умножить на."
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "title": "Can you solve it?",
+      "ru": "Умения и деление",
+      "goal": "Говорить об умениях, вежливо просить и читать деление.",
+      "review": [
+        "Назовите свою профессию и расскажите о рабочем дне.",
+        "Прочитайте 2 × 3 = 6, затем произнесите команду Multiply four by two."
+      ],
+      "words": [
+        [
+          "I can help you.",
+          "Я могу вам помочь."
+        ],
+        [
+          "Can you solve it?",
+          "Можете это решить?"
+        ],
+        [
+          "I can draw a graph.",
+          "Я могу построить график."
+        ],
+        [
+          "I can't hear you.",
+          "Я вас не слышу."
+        ],
+        [
+          "Can you speak slowly?",
+          "Можете говорить медленно?"
+        ],
+        [
+          "Could you repeat that?",
+          "Не могли бы вы повторить?"
+        ],
+        [
+          "Let's check.",
+          "Давайте проверим."
+        ],
+        [
+          "That's correct.",
+          "Это правильно."
+        ]
+      ],
+      "grammar": {
+        "title": "Can + глагол",
+        "rule": "Can + начальная форма глагола без to. Вопрос: Can you + глагол? Отрицание: can't + глагол. Can не меняется по лицам.",
+        "examples": [
+          [
+            "I can teach maths.",
+            "Я могу преподавать математику."
+          ],
+          [
+            "Can you solve the problem?",
+            "Можете решить задачу?"
+          ],
+          [
+            "I can't hear you.",
+            "Я вас не слышу."
+          ]
+        ]
+      },
+      "listening": {
+        "lines": [
+          [
+            "Can you solve it?",
+            "Можете это решить?"
+          ],
+          [
+            "I can help you.",
+            "Я могу вам помочь."
+          ],
+          [
+            "Let's check your answer.",
+            "Давайте проверим ваш ответ."
+          ]
+        ],
+        "question": "Что преподаватель предлагает в конце?",
+        "options": [
+          "Закончить урок",
+          "Проверить ответ",
+          "Продолжить завтра"
+        ],
+        "answer": 1
+      },
+      "math": [
+        [
+          "divide",
+          "разделить"
+        ],
+        [
+          "divided by",
+          "делить на"
+        ],
+        [
+          "quotient",
+          "частное"
+        ],
+        [
+          "Eight divided by two equals four.",
+          "8 ÷ 2 = 4."
+        ],
+        [
+          "Divide nine by three.",
+          "Разделите 9 на 3."
+        ],
+        [
+          "Find the quotient.",
+          "Найдите частное."
+        ]
+      ],
+      "speaking": {
+        "task": "Попросите ученика решить пример 8 ÷ 2, предложите помощь и обсудите ответ.",
+        "model": "Can you solve it? Divide eight by two. I can help you. Eight divided by two equals four. Let's check. That's correct."
+      },
+      "quiz": [
+        {
+          "q": "Выберите правильное предложение.",
+          "o": [
+            "I can to help you.",
+            "I can help you.",
+            "I cans help you."
+          ],
+          "a": 1,
+          "why": "После can используется глагол без to."
+        },
+        {
+          "q": "Я вас не слышу.",
+          "o": [
+            "I can't hear you.",
+            "I can't see you.",
+            "I can hear you."
+          ],
+          "a": 0,
+          "why": "Can't hear — не слышу."
+        },
+        {
+          "q": "Частное",
+          "o": [
+            "sum",
+            "product",
+            "quotient"
+          ],
+          "a": 2,
+          "why": "Quotient — результат деления."
+        },
+        {
+          "q": "Разделите 9 на 3.",
+          "o": [
+            "Divide three by nine.",
+            "Divide nine by three.",
+            "Multiply nine by three."
+          ],
+          "a": 1,
+          "why": "Divide A by B."
+        },
+        {
+          "q": "8 ÷ 2 = 4",
+          "o": [
+            "Eight divided by two equals four.",
+            "Eight times two equals four.",
+            "Four divided by two equals eight."
+          ],
+          "a": 0,
+          "why": "Divided by — разделить на."
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "title": "Simple equations",
+      "ru": "Первое объяснение уравнения",
+      "goal": "Объяснить решение x + 3 = 8 и пользоваться последовательностью действий.",
+      "review": [
+        "Прочитайте все четыре арифметические операции: 1 + 2, 9 − 4, 2 × 3, 8 ÷ 2.",
+        "Произнесите три фразы для проверки ответа."
+      ],
+      "words": [
+        [
+          "First",
+          "Сначала"
+        ],
+        [
+          "Then",
+          "Затем"
+        ],
+        [
+          "Finally",
+          "Наконец"
+        ],
+        [
+          "We need to…",
+          "Нам нужно…"
+        ],
+        [
+          "On both sides",
+          "С обеих сторон"
+        ],
+        [
+          "The left side",
+          "Левая часть"
+        ],
+        [
+          "The right side",
+          "Правая часть"
+        ],
+        [
+          "The solution is…",
+          "Решение — …"
+        ]
+      ],
+      "grammar": {
+        "title": "We need to + глагол",
+        "rule": "Для объяснения алгоритма: First, we need to… Then, we… Finally, … . We need to + инфинитив обозначает необходимость действия.",
+        "examples": [
+          [
+            "First, we need to subtract three.",
+            "Сначала нам нужно вычесть три."
+          ],
+          [
+            "Then, we simplify.",
+            "Затем упрощаем."
+          ],
+          [
+            "Finally, we check the answer.",
+            "Наконец проверяем ответ."
+          ]
+        ]
+      },
+      "listening": {
+        "lines": [
+          [
+            "First, subtract three from both sides.",
+            "Сначала вычтите три из обеих частей."
+          ],
+          [
+            "Then, simplify.",
+            "Затем упростите."
+          ],
+          [
+            "The answer is five.",
+            "Ответ — пять."
+          ]
+        ],
+        "question": "Что необходимо сделать сначала?",
+        "options": [
+          "Прибавить 3 к обеим частям",
+          "Вычесть 3 из обеих частей",
+          "Разделить на 3"
+        ],
+        "answer": 1
+      },
+      "math": [
+        [
+          "equation",
+          "уравнение"
+        ],
+        [
+          "unknown",
+          "неизвестное"
+        ],
+        [
+          "solve",
+          "решить"
+        ],
+        [
+          "simplify",
+          "упростить"
+        ],
+        [
+          "subtract three from both sides",
+          "вычесть 3 из обеих частей"
+        ],
+        [
+          "X plus three equals eight. X equals five.",
+          "x + 3 = 8. x = 5."
+        ]
+      ],
+      "speaking": {
+        "task": "Проведите минутный мини-урок: уравнение x + 3 = 8. Прочитайте его, объясните шаг, проверьте ответ.",
+        "model": "Let's solve the equation. X plus three equals eight. First, subtract three from both sides. Then, simplify: x equals five. Finally, let's check. Five plus three equals eight. That's correct."
+      },
+      "quiz": [
+        {
+          "q": "Как сказать «уравнение»?",
+          "o": [
+            "expression",
+            "equation",
+            "number"
+          ],
+          "a": 1,
+          "why": "Equation — уравнение."
+        },
+        {
+          "q": "Нам нужно упростить.",
+          "o": [
+            "We need simplify.",
+            "We need to simplify.",
+            "We can to simplify."
+          ],
+          "a": 1,
+          "why": "Need to + глагол."
+        },
+        {
+          "q": "Subtract three from both sides.",
+          "o": [
+            "Вычтите 3 из обеих частей.",
+            "Прибавьте 3 к обеим частям.",
+            "Умножьте обе части на 3."
+          ],
+          "a": 0,
+          "why": "Subtract from — вычесть из."
+        },
+        {
+          "q": "First — then — finally",
+          "o": [
+            "затем — сначала — наконец",
+            "сначала — наконец — затем",
+            "сначала — затем — наконец"
+          ],
+          "a": 2,
+          "why": "Порядок повествования."
+        },
+        {
+          "q": "В уравнении x + 3 = 8 решение…",
+          "o": [
+            "X equals eleven.",
+            "X equals five.",
+            "X equals three."
+          ],
+          "a": 1,
+          "why": "8 − 3 = 5."
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "title": "Your first maths lesson",
+      "ru": "Контрольная и первый мини-урок",
+      "goal": "Объединить знакомство, команды и объяснение решения в короткий урок.",
+      "review": [
+        "Представьтесь без подсказки.",
+        "Назовите четыре действия и дайте три команды.",
+        "Объясните x + 3 = 8 без опоры на образец."
+      ],
+      "words": [
+        [
+          "Are you ready?",
+          "Вы готовы?"
+        ],
+        [
+          "Let's begin.",
+          "Начнём."
+        ],
+        [
+          "Great work today!",
+          "Отличная работа сегодня!"
+        ],
+        [
+          "Any questions?",
+          "Есть вопросы?"
+        ],
+        [
+          "Please try again.",
+          "Попробуйте ещё раз, пожалуйста."
+        ],
+        [
+          "See you next time.",
+          "До следующей встречи."
+        ]
+      ],
+      "grammar": {
+        "title": "Соединяем знакомые структуры",
+        "rule": "В одном мини-уроке используйте I am…, Do you…?, Can you…?, команды с начальной формой глагола и связки First, Then, Finally.",
+        "examples": [
+          [
+            "I am a maths teacher.",
+            "Я преподаватель математики."
+          ],
+          [
+            "Can you solve this equation?",
+            "Можете решить это уравнение?"
+          ],
+          [
+            "First, subtract two.",
+            "Сначала вычтите два."
+          ]
+        ]
+      },
+      "listening": {
+        "lines": [
+          [
+            "Hello! Are you ready?",
+            "Здравствуйте! Вы готовы?"
+          ],
+          [
+            "Let's solve the equation.",
+            "Давайте решим уравнение."
+          ],
+          [
+            "X plus two equals seven.",
+            "x + 2 = 7."
+          ],
+          [
+            "Subtract two from both sides.",
+            "Вычтите 2 из обеих частей."
+          ],
+          [
+            "X equals five.",
+            "x = 5."
+          ]
+        ],
+        "question": "Какое уравнение только что разобрали?",
+        "options": [
+          "x + 3 = 8",
+          "x + 2 = 7",
+          "x − 2 = 7"
+        ],
+        "answer": 1
+      },
+      "math": [
+        [
+          "sum",
+          "сумма"
+        ],
+        [
+          "difference",
+          "разность"
+        ],
+        [
+          "product",
+          "произведение"
+        ],
+        [
+          "quotient",
+          "частное"
+        ],
+        [
+          "X plus four equals nine.",
+          "x + 4 = 9."
+        ],
+        [
+          "Check your solution.",
+          "Проверьте решение."
+        ]
+      ],
+      "speaking": {
+        "task": "Без предварительного чтения образца представьтесь, начните урок, объясните x + 4 = 9, задайте вопрос и завершите занятие. Запишите себя и прослушайте. Оцените, понятна ли последовательность действий.",
+        "model": "Hello! My name is [your name]. I teach maths. Are you ready? Let's begin. X plus four equals nine. First, subtract four from both sides. Then, simplify: x equals five. Can you check the answer? Five plus four equals nine. Great work today! See you next time."
+      },
+      "quiz": [
+        {
+          "q": "Я преподаватель математики.",
+          "o": [
+            "I am a maths teacher.",
+            "I are maths teacher.",
+            "I teach a maths."
+          ],
+          "a": 0,
+          "why": "I am a + профессия."
+        },
+        {
+          "q": "Do you understand? — краткий утвердительный ответ",
+          "o": [
+            "Yes, I am.",
+            "Yes, I do.",
+            "Yes, I can."
+          ],
+          "a": 1,
+          "why": "Do → Yes, I do."
+        },
+        {
+          "q": "Вычтите 4 из обеих частей.",
+          "o": [
+            "Divide both sides by four.",
+            "Add four to both sides.",
+            "Subtract four from both sides."
+          ],
+          "a": 2,
+          "why": "Subtract A from B."
+        },
+        {
+          "q": "Сумма, разность, произведение, частное",
+          "o": [
+            "sum, difference, product, quotient",
+            "product, quotient, sum, difference",
+            "difference, sum, quotient, product"
+          ],
+          "a": 0,
+          "why": "Это названия результатов операций."
+        },
+        {
+          "q": "Can you solve it?",
+          "o": [
+            "Вы уже решили?",
+            "Можете это решить?",
+            "Вам нужно это переписать?"
+          ],
+          "a": 1,
+          "why": "Can — возможность или способность."
+        },
+        {
+          "q": "8 ÷ 2 = 4",
+          "o": [
+            "Eight plus two equals four.",
+            "Eight divided by two equals four.",
+            "Eight times two equals four."
+          ],
+          "a": 1,
+          "why": "Divided by — делить на."
+        },
+        {
+          "q": "При x + 4 = 9, x равно…",
+          "o": [
+            "X equals thirteen.",
+            "X equals four.",
+            "X equals five."
+          ],
+          "a": 2,
+          "why": "9 − 4 = 5."
+        },
+        {
+          "q": "Как закончить урок?",
+          "o": [
+            "See you next time.",
+            "Look at the board.",
+            "What is your name?"
+          ],
+          "a": 0,
+          "why": "До следующей встречи."
+        }
+      ]
+    }
+  ],
+  "roadmap": [
+    [
+      8,
+      "Numbers 11–100: числительные и возраст",
+      "Tell your age and read two-digit numbers."
+    ],
+    [
+      9,
+      "Personal information: вопросы о себе",
+      "Ask and answer basic personal questions."
+    ],
+    [
+      10,
+      "Plural nouns: предметы и фигуры",
+      "Name and count objects and shapes."
+    ],
+    [
+      11,
+      "There is / There are: кабинет и доска",
+      "Describe a classroom and geometric diagram."
+    ],
+    [
+      12,
+      "Comparisons: больше, меньше, равно",
+      "Compare numbers and objects."
+    ],
+    [
+      13,
+      "Fractions: числитель и знаменатель",
+      "Read and describe simple fractions."
+    ],
+    [
+      14,
+      "Диагностика 2: знакомство + дроби",
+      "Give a two-minute mini-lesson."
+    ],
+    [
+      15,
+      "Present Simple: he / she / it",
+      "Describe a pupil's routine."
+    ],
+    [
+      16,
+      "Present Simple: вопросы и отрицания",
+      "Ask a pupil about their studies."
+    ],
+    [
+      17,
+      "Prepositions: положение объектов",
+      "Describe positions on a diagram."
+    ],
+    [
+      18,
+      "Decimals: десятичные дроби",
+      "Read decimals and compare values."
+    ],
+    [
+      19,
+      "Percentages: проценты и покупки",
+      "Explain a discount in simple English."
+    ],
+    [
+      20,
+      "Time and scheduling: расписание уроков",
+      "Arrange an appointment."
+    ],
+    [
+      21,
+      "Диагностика 3: расписание + проценты",
+      "Simulate messages and solve a percentage problem."
+    ],
+    [
+      22,
+      "Present Continuous: что происходит сейчас",
+      "Describe the steps you are showing."
+    ],
+    [
+      23,
+      "Past Simple: предыдущий урок",
+      "Say what a learner did yesterday."
+    ],
+    [
+      24,
+      "Future: will / going to",
+      "Explain the next lesson plan."
+    ],
+    [
+      25,
+      "Geometry: angles and triangles",
+      "Describe shapes and angles."
+    ],
+    [
+      26,
+      "Algebra: expressions and brackets",
+      "Explain expanding or simplifying brackets."
+    ],
+    [
+      27,
+      "Graphs: coordinate axes",
+      "Describe a point and a simple graph."
+    ],
+    [
+      28,
+      "Диагностика 4: практический диалог",
+      "Teach a short prepared topic."
+    ],
+    [
+      29,
+      "Parents: переписка, цели и обратная связь",
+      "Answer a parent about lesson goals."
+    ],
+    [
+      30,
+      "Итог: первый подготовленный урок",
+      "Give a 3–5 minute lesson and self-assess."
+    ]
+  ]
+}
